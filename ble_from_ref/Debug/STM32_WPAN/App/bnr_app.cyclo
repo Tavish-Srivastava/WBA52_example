@@ -1,0 +1,3 @@
+../STM32_WPAN/App/bnr_app.c:89:6:BNR_Notification	1
+../STM32_WPAN/App/bnr_app.c:118:6:BNR_APP_EvtRx	3
+../STM32_WPAN/App/bnr_app.c:155:6:BNR_APP_Init	1

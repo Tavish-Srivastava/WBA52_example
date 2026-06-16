@@ -1,0 +1,16 @@
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:29:6:ll_sys_init	8	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:39:6:ll_sys_delay_us	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:50:6:ll_sys_assert	32	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:66:6:ll_sys_radio_ack_ctrl	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:76:6:ll_sys_radio_wait_for_busclkrdy	8	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:86:6:ll_sys_get_rng	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:96:6:ll_sys_setup_radio_intr	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:107:6:ll_sys_setup_radio_sw_low_intr	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:117:6:ll_sys_radio_sw_low_intr_trigger	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:127:6:ll_sys_radio_evt_not	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:145:6:ll_sys_rco_clbr_not	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:163:6:ll_sys_request_temperature	8	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:173:6:ll_sys_bg_process	8	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:189:6:ll_sys_schldr_timing_update_not	16	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:199:9:ll_sys_get_concurrent_state_machines_num	4	static
+../Middlewares/ST/STM32_WPAN/link_layer/ll_sys/src/ll_sys_intf.c:204:13:HostStack_Process	4	static

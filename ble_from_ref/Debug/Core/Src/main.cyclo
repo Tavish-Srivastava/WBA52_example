@@ -1,0 +1,17 @@
+../Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_pwr.h:850:22:LL_PWR_SetICacheRAMStopRetention	1
+../Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_icache.h:219:22:LL_ICACHE_Enable	1
+../Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_icache.h:252:22:LL_ICACHE_SetMode	1
+../Core/Src/main.c:80:5:main	1
+../Core/Src/main.c:139:6:SystemClock_Config	5
+../Core/Src/main.c:199:6:PeriphCommonClock_Config	2
+../Core/Src/main.c:219:6:MX_ADC4_Init	3
+../Core/Src/main.c:278:6:MX_CRC_Init	2
+../Core/Src/main.c:311:13:MX_GPDMA1_Init	1
+../Core/Src/main.c:341:6:MX_ICACHE_Init	1
+../Core/Src/main.c:371:6:MX_RAMCFG_Init	2
+../Core/Src/main.c:400:6:MX_RNG_Init	2
+../Core/Src/main.c:427:6:MX_RTC_Init	5
+../Core/Src/main.c:497:13:MX_USART1_UART_Init	5
+../Core/Src/main.c:545:13:MX_GPIO_Init	1
+../Core/Src/main.c:568:6:Error_Handler	1
+../Core/Src/main.c:586:6:assert_failed	1
